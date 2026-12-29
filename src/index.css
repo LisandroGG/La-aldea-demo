@@ -1,0 +1,6 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.leaflet-container { background: #cfe0c3; font: inherit; }
+.leaflet-bar a { width: 44px !important; height: 44px !important; line-height: 44px !important; }
